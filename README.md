@@ -2,7 +2,7 @@
 
 Empowering unorganised workers through fair employment opportunities.
 
-Static site (HTML/CSS/JS, no build step) served with GitHub Pages.
+Live at https://tanmayyzade.github.io/hyreus/ — static site (HTML/CSS/JS, no build step) served with GitHub Pages.
 
 - `index.html` – home
 - `about-us.html` – vision & what we do
